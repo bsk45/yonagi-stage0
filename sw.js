@@ -1,6 +1,6 @@
 // 組み立てのときに、版とファイルの一覧が入る。
-const VERSION = '37200d9c3c389f96';
-const FILES = ["./assets/index-Cr0KgQb-.css","./assets/index-Dy-I3Mdh.js","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./index.html","./manifest.webmanifest"];
+const VERSION = 'bfe3f4ab5cd5e9a4';
+const FILES = ["./assets/index-CmlmgW1U.css","./assets/index-CnoRuRi2.js","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./index.html","./manifest.webmanifest"];
 const PREFIX = 'yonagi-app-';
 const CACHE = PREFIX + VERSION;
 
