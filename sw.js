@@ -1,6 +1,6 @@
 // 組み立てのときに、版とファイルの一覧が入る。
-const VERSION = '0d37181c174e5be4';
-const FILES = ["./assets/cities-HIiT2VTt.js","./assets/index-ZFzGNvYW.js","./assets/index-wSkiIvCi.css","./index.html","./manifest.webmanifest","./manta-192.png","./manta-512.png","./manta-maskable-512.png"];
+const VERSION = '1a04ae246028310c';
+const FILES = ["./assets/cities-HIiT2VTt.js","./assets/index-B-7XmnDf.js","./assets/index-BnUebArZ.css","./index.html","./manifest.webmanifest","./manta-192.png","./manta-512.png","./manta-maskable-512.png"];
 const PREFIX = 'yonagi-app-';
 const CACHE = PREFIX + VERSION;
 const LAZY = /\/cities-[\w-]{8}\.js$/;
